@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean | Coffee Menu</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">☕ BREW<span>&</span>BEAN</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="cart">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">FRESHLY BREWED EVERY DAY</p>
+
+            <h1>Good Coffee.<br>
+                <span>Good Mood.</span>
+            </h1>
+
+            <p>
+                Every cup tells a story. Discover your perfect
+                coffee moment with our handcrafted blends.
+            </p>
+
+            <a href="#menu" class="hero-btn">Explore Menu ↗</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900" alt="Freshly brewed coffee">
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+
+        <div class="section-heading">
+            <p class="tagline">OUR SPECIAL SELECTION</p>
+            <h2>Discover Our <span>Coffee Menu</span></h2>
+            <p>Made with love, served with passion.</p>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All Coffee</button>
+            <button class="filter-btn" data-category="hot">Hot Coffee</button>
+            <button class="filter-btn" data-category="cold">Cold Coffee</button>
+            <button class="filter-btn" data-category="special">Specials</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+
+            <!-- Products added using JavaScript -->
+
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+        <p class="tagline">A LITTLE ABOUT US</p>
+        <h2>More Than Just A <span>Cup Of Coffee.</span></h2>
+        <p>
+            We believe every coffee moment deserves something special.
+            Fresh beans, quality ingredients and a whole lot of love.
+        </p>
+    </section>
+
+    <footer>
+        <h2>BREW<span>&</span>BEAN</h2>
+        <p>Crafted with love. Brewed with passion. © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
